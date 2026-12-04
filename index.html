@@ -603,74 +603,156 @@ body::before{content:"";position:fixed;left:0;right:0;top:0;height:6px;z-index:6
 .igw{border-radius:16px;overflow:hidden;background:#fff;box-shadow:inset 0 0 0 1px var(--line)}
 .igw iframe{display:block;width:100%;height:600px;border:0}
 
-/* ===== ESCO pharmacy theme: drop holiday decor ===== */
-body::before{background:linear-gradient(90deg,#17733d,#25964f 50%,#9bd36a) !important;height:5px}
-.tile{display:none !important}
-.ribbon .rf{color:#bff0cf !important}
-.h1 .g{background:linear-gradient(100deg,#125f32 0%,#25964f 50%,#7cc95a 100%) !important;-webkit-background-clip:text !important;background-clip:text !important}
-.silver-line{background:linear-gradient(90deg,#17733d,#9bd36a) !important}
-.hero-shot img{box-shadow:0 30px 70px -28px rgba(18,95,50,.45),0 0 0 6px #fff,0 0 0 7px rgba(37,150,79,.35)}
-.hero-shot.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;overflow:visible;box-shadow:none;max-width:560px;margin:0 auto}
-.hero-shot.duo img{aspect-ratio:9/14;object-fit:cover}
-.stock{background:linear-gradient(110deg,#17733d 0%,#25964f 60%,#7cc95a 100%) !important}
+/* ===== Pharmacy theme (matches creator deck): pine green, mint, clinical white ===== */
+:root{
+  --bg:#f3f6f5;--ink:#14201c;--ink2:#3c4a45;--ink3:#64736d;
+  --blue:#1f9e7a;--blue-d:#0f4d3c;--blue-s:#dff3ec;--blue-ss:#f1f9f6;
+  --mint:#c0392b;--mint-d:#a5281c;--mint-s:#fbecea;
+  --line:rgba(15,77,60,.14);
+  --silver:linear-gradient(90deg,#0f4d3c,#1f9e7a);
+  --grad:linear-gradient(110deg,#0f4d3c 0%,#1f9e7a 100%);
+  --shadow:0 1px 2px rgba(15,77,60,.05),0 10px 30px -14px rgba(15,77,60,.18);
+  --shadow-lg:0 2px 4px rgba(15,77,60,.05),0 26px 60px -24px rgba(15,77,60,.28);
+  --fk-b:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 3h6v6h6v6h-6v6H9v-6H3V9h6z' fill='%231f9e7a'/%3E%3C/svg%3E");
+  --fk-m:var(--fk-b);
+}
+body{font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;background:var(--bg) !important}
+.h1,.sh,.ctitle,.stock-t,.cnum,.mt,.et,.dd h3,.tagbig,.prods .pn{font-family:"Poppins","Inter",sans-serif}
+body::before{background:#0f4d3c !important;height:5px}
+.amb{display:none}
+.core::after,.stock-in::after,.step::after,.tip::after,.hook::before,.stock-in::before{display:none !important}
+.core{background:#fff}.step{background:#fff}
+.step .sn{background:var(--blue-d) !important;border-radius:12px}
+.cnum{background:none !important;-webkit-text-fill-color:var(--blue-d);color:var(--blue-d)}
+.h1{font-weight:700;letter-spacing:-.02em;line-height:1.05;font-size:clamp(36px,9vw,64px)}
+.h1 .g{background:none !important;-webkit-text-fill-color:var(--blue);color:var(--blue)}
+.sh{font-weight:700;letter-spacing:-.02em;font-size:clamp(26px,6vw,38px)}
+.sh::before{width:.42em;height:.42em}
+.silver-line{background:var(--blue) !important;height:4px !important}
+.kicker{letter-spacing:.12em}
+.stock{background:var(--blue-d) !important;box-shadow:var(--shadow-lg)}
+.br{background:var(--blue-ss)}
+.br .cta{background:var(--blue-d);box-shadow:0 8px 18px rgba(15,77,60,.25);animation:none}
 .conf{background:var(--blue-s) !important;color:var(--blue-d) !important}
-.fill{background:#fff3b0;color:#7a5a00;padding:1px 6px;border-radius:6px;font-weight:800;font-style:normal}
-.expect{list-style:none;display:grid;gap:12px;margin-top:22px}
-@media (min-width:760px){.expect{grid-template-columns:repeat(3,1fr)}}
-.expect li{background:#fff;border-radius:var(--r-lg);box-shadow:var(--shadow);overflow:hidden}
-.expect img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.expect .ex{padding:16px 18px 18px}
-.expect .en{font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--blue-d)}
-.expect .et{margin-top:4px;font-size:17px;font-weight:800;line-height:1.35}
-.expect .ed{margin-top:4px;font-size:14.5px;color:var(--ink2);line-height:1.5}
+.nav{box-shadow:inset 0 0 0 1px var(--line),0 10px 30px -16px rgba(15,77,60,.3)}
+.vn-chips span{background:var(--blue-d)}
+.ost{background:var(--blue-d)}.ost b{color:#a8ecd6}
+.demo .dm{box-shadow:0 10px 24px -14px rgba(15,77,60,.45),0 0 0 2px #fff,0 0 0 3px var(--line)}
+.capbox .tag{background:var(--blue-s);color:var(--blue-d)}
+#copyAll{background:var(--blue-d)}
+.hero-grid.ph2{grid-template-columns:1fr !important}
+@media (min-width:860px){.hero-grid.ph2{grid-template-columns:1.1fr .9fr !important;gap:40px}}
+.hero-img{border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);background:#fff;max-width:440px;margin:0 auto}
+.hero-img img{width:100%;aspect-ratio:8/9;object-fit:cover}
+.addr{margin-top:18px;display:inline-flex;gap:10px;align-items:center;padding:10px 16px;border-radius:14px;background:#fff;box-shadow:inset 0 0 0 1px var(--line);font-size:15px;color:var(--ink2)}
+.addr b{color:var(--blue-d)}
+.prods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+@media (min-width:700px){.prods{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.prods figure{margin:0;background:#fff;border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.prods img{width:100%;aspect-ratio:2/3;object-fit:cover}
+.prods figcaption{padding:12px 14px 14px}
+.prods .pn{font-weight:700;font-size:15.5px;color:var(--ink)}
+.prods .pb{margin-top:2px;font-size:13px;font-weight:600;color:var(--ink3)}
+.prods .pb.new{color:var(--blue)}
+.pnote{margin-top:14px;padding:12px 16px;border-radius:14px;background:var(--blue-s);color:var(--blue-d);font-weight:700;font-size:15px}
+.events{display:grid;gap:14px;margin-top:22px}
+@media (min-width:700px){.events{grid-template-columns:1fr 1fr}}
+.ev{background:#fff;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow)}
+.ev img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.ev .ex{padding:16px 18px 20px}
+.ev .en{font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--blue)}
+.ev .et{margin-top:4px;font-size:19px;font-weight:700;line-height:1.3;color:var(--blue-d)}
+.ev .ed{margin-top:6px;font-size:15px;color:var(--ink2);line-height:1.55}
+.dd{display:grid;gap:14px;margin-top:22px}
+@media (min-width:700px){.dd{grid-template-columns:1fr 1fr}}
+.dd>div{background:#fff;border-radius:var(--r-lg);padding:22px;box-shadow:var(--shadow)}
+.dd h3{font-size:20px;color:var(--blue-d)}
+.dd .no h3{color:var(--mint-d)}
+.dd ul{list-style:none;margin-top:12px;display:grid;gap:10px}
+.dd li{position:relative;padding-left:30px;font-size:15.5px;line-height:1.5;color:var(--ink2)}
+.dd li::before{content:"✓";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;color:#fff;background:var(--blue)}
+.dd .no li::before{content:"✕";background:var(--mint)}
+.tagwrap{margin-top:22px;background:#fff;border-radius:var(--r-lg);padding:24px;box-shadow:var(--shadow)}
+.tagwrap .l{font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--blue)}
+.tagbig{margin-top:4px;font-size:clamp(26px,7vw,40px);font-weight:700;color:var(--blue-d);line-height:1.1}
+.tagwrap .s{font-size:14.5px;color:var(--ink3)}
+.tagwrap .tags{margin-top:10px}
+.tagwrap .tag{background:var(--blue-ss);color:var(--blue-d);box-shadow:inset 0 0 0 1px var(--line)}
 .ttembed{border-radius:16px;overflow:hidden;background:#000;box-shadow:var(--shadow)}
 .ttembed iframe{display:block;width:100%;height:740px;border:0}
-.ost{margin-top:8px;padding:10px 12px;border-radius:12px;background:#111317;color:#fff;font-size:14px;font-weight:800;line-height:1.45}
-.ost b{display:block;font-size:11px;letter-spacing:.1em;color:#9bd36a;margin-bottom:2px}
+.ost{margin-top:8px;padding:10px 12px;border-radius:12px;color:#fff;font-size:14px;font-weight:800;line-height:1.45}
+.ost b{display:block;font-size:11px;letter-spacing:.1em;margin-bottom:2px}
 .demo.two{grid-template-columns:repeat(2,1fr);max-width:420px}
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
 </head><body>
 <div class="amb" aria-hidden="true"><i class="tile"></i></div>
-<nav class="nav" aria-label="Guide"><a class="brand" href="#home">VT COSMETICS <span>· ESCO PHARMACY SKIN ANALYSIS GUIDE</span></a><span class="conf">CREATOR GUIDE</span></nav>
+<nav class="nav" aria-label="Guide"><a class="brand" href="#home">VT COSMETICS <span>· ESCO PHARMACY CREATOR GUIDE</span></a><span class="conf">CREATOR GUIDE</span></nav>
 <main id="top">
 <section class="view on" id="v-home">
  <header class="hero"><div class="wrap">
-  <div class="ribbon rv"><span>FREE SKIN ANALYSIS</span><span class="rf" aria-hidden="true">✦</span><span>VT × ESCO PHARMACY NYC</span></div>
-  <div class="hero-grid bf">
-   <div class="rv"><span class="kicker">ESCO PHARMACY VISIT · CREATOR GUIDE</span>
-    <h1 class="h1">FREE SKIN ANALYSIS <span class="g">IN NEW YORK CITY</span></h1><div class="silver-line" aria-hidden="true"></div>
-    <p class="sub"><b>No flight to Korea needed.</b><br>Get a high-tech skin scan at ESCO Pharmacy, see your results, and get a VT routine matched to your skin.</p>
-    <p class="sub" style="margin-top:10px">📍 ESCO Pharmacy · 687 9th Ave, New York, NY 10036<br>🗓 Your visit: <span class="fill">[DATE / TIME]</span></p></div>
-   <div class="hero-media rv"><div class="hero-shot duo"><img src="img/ref/t16.jpg" alt="Skin scanner being used on a creator's cheek"><img src="img/ref/t25.jpg" alt="Skin analysis results on the machine's screen"></div></div>
+  <div class="hero-grid ph2">
+   <div class="rv"><span class="kicker">CREATOR GUIDE · ESCO PHARMACY, NYC</span>
+    <h1 class="h1">Discover VT Cosmetics <span class="g">at Local NYC Pharmacies</span></h1><div class="silver-line" aria-hidden="true"></div>
+    <p class="sub"><b>VT is launching in U.S. pharmacies, starting at ESCO in NYC.</b><br>Visit, get a free skin analysis (including a preview of how your skin could age), and get VT picks matched to your results.</p>
+    <div class="addr">📍 <span><b>ESCO Pharmacy</b><br>687 9th Ave, New York, NY 10036</span></div></div>
+   <div class="hero-media rv"><div class="hero-img"><img src="img/deck/hero.jpg" alt="VT Reedle Shot bottles lined up"></div></div>
   </div></div></header>
 
  <section style="padding-top:8px"><div class="wrap">
-  <h2 class="sh rv">THE STORY</h2>
-  <div class="msg">
-   <div class="mcard rv"><div class="ml">THEME</div><div class="mt">Free Skincare Analysis in New York City</div></div>
-   <div class="mcard rv"><div class="ml">KEY MESSAGE</div><div class="mt">The Korean skin-analysis experience, now at your local pharmacy.</div><div class="ms">No need to fly to Korea or go to Olive Young.</div></div>
-   <div class="mcard rv"><div class="ml">STORYLINE</div><div class="mt">Scan → Results → Advice → My VT routine</div><div class="ms">Show the whole visit, start to finish, the way you experienced it.</div></div>
+  <h2 class="sh rv">Discover your skin with a complimentary skin analysis</h2>
+  <div class="events">
+   <div class="ev rv"><img src="img/deck/ev1.jpg" alt="Event 01: What's your skin MBTI? Free skin type analysis" loading="lazy"><div class="ex"><div class="en">EVENT 01 · SKIN TYPE</div><div class="et">What’s your skin MBTI?</div><div class="ed">Get a detailed breakdown of your skin type and specific skin concerns, free of charge.</div></div></div>
+   <div class="ev rv"><img src="img/deck/ev2.jpg" alt="Event 02: Meet your future skin, a skin aging simulation" loading="lazy"><div class="ex"><div class="en">EVENT 02 · SEE HOW YOUR SKIN COULD AGE</div><div class="et">Meet your future skin</div><div class="ed">Explore your skin aging simulation and capture your genuine reaction to the results.</div></div></div>
   </div>
  </div></section>
 
  <section style="padding-top:28px"><div class="wrap">
-  <h2 class="sh rv">WHAT HAPPENS AT YOUR VISIT</h2>
-  <ul class="expect">
-   <li class="rv"><img src="img/ref/t18.jpg" alt="Skin scanner on the face" loading="lazy" style="object-position:50% 40%"><div class="ex"><div class="en">STEP 1</div><div class="et">Skin scan</div><div class="ed">A staff member scans your skin with the machine. It takes just a few minutes.</div></div></li>
-   <li class="rv"><img src="img/ref/t23.jpg" alt="Results screen" loading="lazy"><div class="ex"><div class="en">STEP 2</div><div class="et">Your results &amp; future skin</div><div class="ed">Hydration, wrinkles, sensitivity and more, plus a preview of how your skin may age.</div></div></li>
-   <li class="rv"><img src="img/ref/t31.jpg" alt="Basket of recommended products" loading="lazy" style="object-position:50% 70%"><div class="ex"><div class="en">STEP 3</div><div class="et">Consultation &amp; VT products</div><div class="ed">The associates explain your results and recommend VT products for your skin type.</div></div></li>
-  </ul>
+  <h2 class="sh rv">What you’ll find in store</h2>
+  <div class="prods">
+   <figure class="rv"><img src="img/deck/p_reedle.jpg" alt="VT Reedle Shot" loading="lazy"><figcaption><div class="pn">Reedle Shot</div><div class="pb">Best-Seller</div></figcaption></figure>
+   <figure class="rv"><img src="img/deck/p_pdrn.jpg" alt="VT Vegan PDRN line" loading="lazy"><figcaption><div class="pn">Vegan PDRN</div><div class="pb">Best-Seller</div></figcaption></figure>
+   <figure class="rv"><img src="img/deck/p_azelaic.jpg" alt="VT Azelaic Acid line" loading="lazy"><figcaption><div class="pn">Azelaic Acid</div><div class="pb new">New in store</div></figcaption></figure>
+   <figure class="rv"><img src="img/deck/p_retinal.jpg" alt="VT Retinal Peptide line" loading="lazy"><figcaption><div class="pn">Retinal Peptide</div><div class="pb new">New in store</div></figcaption></figure>
+   <figure class="rv"><img src="img/deck/p_gluca.jpg" alt="VT Glucamune line" loading="lazy"><figcaption><div class="pn">Glucamune</div><div class="pb new">New in store</div></figcaption></figure>
+  </div>
+  <p class="pnote rv">Available in store for the first time: Azelaic Acid, Retinal Peptide &amp; Glucamune</p>
+ </div></section>
+
+ <section style="padding-top:28px"><div class="wrap">
+  <h2 class="sh rv">Dos and don’ts</h2>
+  <div class="dd">
+   <div class="rv"><h3>Do</h3><ul>
+    <li>Showcase the ESCO Pharmacy storefront and VT product displays.</li>
+    <li>Capture your skin analysis experience and genuine reactions.</li>
+    <li>Make sure VT branding and product names are clearly visible.</li>
+    <li>Highlight VT’s launch in U.S. pharmacies.</li>
+    <li>Tag <b>@vtcosmetics_global</b> in your content.</li>
+    <li>Mention the upcoming giveaway and encourage viewers to stay tuned.</li>
+    <li>Disclose your visit with the paid-partnership label or <b>#gifted</b>.</li>
+   </ul></div>
+   <div class="no rv"><h3>Don’t</h3><ul>
+    <li>Imply that all customers will receive complimentary products.</li>
+    <li>Create standalone unboxing videos.</li>
+    <li>Read directly from a script.</li>
+    <li>Focus only on the skin analysis without highlighting VT’s pharmacy launch.</li>
+    <li>Make unsupported skincare claims or guarantee results.</li>
+   </ul></div>
+  </div>
+ </div></section>
+
+ <section style="padding-top:28px"><div class="wrap">
+  <div class="tagwrap rv"><div class="l">TAG US</div><div class="tagbig">@vtcosmetics_global</div><div class="s">on TikTok and Instagram</div>
+   <div class="l" style="margin-top:18px">HASHTAGS</div><div class="tags"><span class="tag">#VTCosmetics</span> <span class="tag">#VTPharmacyLaunch</span> <span class="tag">#FreeSkinAnalysis</span> <span class="tag">#SkinAnalysis</span> <span class="tag">#NYC</span> <span class="tag">#ThingsToDoInNYC</span> <span class="tag">#KBeauty</span> <span class="tag">#KoreanSkincare</span> <span class="tag">#ESCOPharmacy</span></div></div>
  </div></section>
 
  <section class="notes" style="padding-top:28px"><div class="wrap"><div class="shell rv"><div class="core">
-  <h2 class="notes-h">PLEASE NOTE</h2>
+  <h2 class="notes-h">FILMING TIPS</h2>
   <ul class="nlist">
    <li><b>Film vertical (9:16), 30–60 seconds.</b> Post as a TikTok and/or Instagram Reel.</li>
    <li><b>Speak brightly, cheerfully and clearly.</b> Every word should be easy to hear.</li>
-   <li><b>Watch your lighting.</b> Stand facing the light, not with a window behind you.</li>
+   <li><b>Watch your lighting.</b> Face the light, and don’t stand with a window behind you.</li>
    <li><b>Film more than you need.</b> Take 3–5 seconds of every step. You can cut it down later.</li>
-   <li><b>Say it your way.</b> Scripts are examples. Only say what’s true for you.</li>
-   <li><b>Disclose the visit.</b> Turn on the paid-partnership / branded-content label, or add <b>#gifted</b>.</li>
   </ul></div></div></div></section>
 
  <section id="stock" style="padding-top:8px"><div class="wrap"><div class="stock rv"><div class="stock-in">
@@ -685,17 +767,19 @@ body::before{background:linear-gradient(90deg,#17733d,#25964f 50%,#9bd36a) !impo
 <section class="view" id="v-visit"><div class="wrap" style="padding-top:18px">
  <a class="back" href="#home">← Back to main</a>
  <article class="concept" id="concept-01">
-  <div class="chead rv"><span class="cnum">01</span><span class="when">IN-STORE VISIT · FREE SKIN ANALYSIS</span><h3 class="ctitle">Free Skin Analysis at ESCO Pharmacy</h3><span class="tgt">Video · TikTok / Reels · 9:16 · 30–60 sec</span></div>
+  <div class="chead rv"><span class="cnum">01</span><span class="when">IN-STORE VISIT · FREE SKIN ANALYSIS</span><h3 class="ctitle">Free Skin Analysis at ESCO Pharmacy</h3><span class="tgt">📍 687 9th Ave, New York, NY 10036</span><span class="tgt">Video · TikTok / Reels · 9:16 · 30–60 sec</span></div>
   <div class="vnote rv">
    <h4 class="vn-h">PLEASE NOTE</h4>
    <ol class="vn-l">
     <li><b>Speak brightly, cheerfully and clearly.</b> Every word should be easy to hear.</li>
     <li><b>Watch your lighting.</b> Not too bright, not too dark.</li>
     <li><b>Add a caption on screen</b> in the first 3 seconds (Step 01).</li>
+    <li><b>Don’t read from the script.</b> Use it as a guide and say it naturally.</li>
     <li><b>Disclose the visit</b> with the paid-partnership label or <b>#gifted</b>.</li>
+    <li><b>Check the Dos &amp; Don’ts</b> on the <a href="#home" style="text-decoration:underline">main page</a> before you film.</li>
    </ol>
    <div class="vn-tags"><b>REQUIRED MENTION &amp; HASHTAGS</b>
-    <div class="vn-chips"><span>@vtcosmetics_global</span><span class="alt"><i class="fill">[HASHTAGS]</i></span></div></div>
+    <div class="vn-chips"><span>@vtcosmetics_global</span><span>#VTCosmetics</span><span>#VTPharmacyLaunch</span><span>#FreeSkinAnalysis</span><span>#SkinAnalysis</span><span>#NYC</span><span>#ThingsToDoInNYC</span><span>#KBeauty</span><span>#KoreanSkincare</span><span>#ESCOPharmacy</span></div></div>
   </div>
   <div class="cgrid">
    <aside class="ref rv"><p class="rnote" style="margin:0 0 12px"><b>FOLLOW THIS FLOW:</b> arrive → show the pharmacy → skin scan → results → future skin → consultation → your VT products → walk the store &amp; sign off.</p>
@@ -722,8 +806,8 @@ body::before{background:linear-gradient(90deg,#17733d,#25964f 50%,#9bd36a) !impo
       <div class="demo"><figure><div class="dm"><img src="img/ref/t16.jpg" alt="Staff scanning the creator's forehead" loading="lazy"></div><figcaption>Wide: you at the machine</figcaption></figure><figure><div class="dm"><img src="img/ref/t18.jpg" alt="Scanner on the creator's cheek" loading="lazy"></div><figcaption>Close: scanner on your skin</figcaption></figure></div></div></li>
 
      <li class="step"><span class="sn">04</span><div><h4>Show your skin results</h4>
-      <div class="fgd"><b>FILM GUIDE</b><p>• Point your camera at the <b>results screen</b><br>• Point at or tap each result as you name it (hydration, wrinkles, sensitivity…)<br>• Hold each screen for 2–3 seconds so viewers can read it</p></div>
-      <div class="script"><b>SCRIPT · EXAMPLE</b>“It analyzes everything, from hydration and wrinkles to sensitivity…”</div>
+      <div class="fgd"><b>FILM GUIDE</b><p>• Point your camera at the <b>results screen</b><br>• Show your <b>skin type</b> (your “skin MBTI”) first<br>• Point at or tap each result as you name it (hydration, wrinkles, sensitivity…)<br>• Hold each screen for 2–3 seconds so viewers can read it</p></div>
+      <div class="script"><b>SCRIPT · EXAMPLE</b>“It tells you your skin type and analyzes everything, from hydration and wrinkles to sensitivity…”</div>
       <div class="demo"><figure><div class="dm"><img src="img/ref/t20.jpg" alt="Sensitivity map on the results screen" loading="lazy"></div><figcaption>“…sensitivity”</figcaption></figure><figure><div class="dm"><img src="img/ref/t23.jpg" alt="Skin type and score screen" loading="lazy"></div><figcaption>“It gives you a score”</figcaption></figure><figure><div class="dm"><img src="img/ref/t25.jpg" alt="Radar chart of skin results" loading="lazy"></div><figcaption>“…so you can identify”</figcaption></figure></div></div></li>
 
      <li class="step"><span class="sn">05</span><div><h4>Your future skin (aging preview)</h4>
@@ -736,15 +820,15 @@ body::before{background:linear-gradient(90deg,#17733d,#25964f 50%,#9bd36a) !impo
       <div class="script"><b>SCRIPT · EXAMPLE</b>“I’m new to skincare, so it was especially helpful that the associates are right there to guide you through the whole process and explain the right products for your skin type.”</div>
       <div class="demo"><figure><div class="dm"><img src="img/ref/t28.jpg" alt="Associate writing notes about the creator's skin" loading="lazy"></div><figcaption>“…skincare beginner”</figcaption></figure><figure><div class="dm"><img src="img/ref/t30.jpg" alt="Product display" loading="lazy"></div><figcaption>“…helping in suggesting products”</figcaption></figure></div></div></li>
 
-     <li class="step"><span class="sn">07</span><div><h4>Show the VT products you got</h4>
-      <div class="fgd"><b>FILM GUIDE</b><p>• Hold up the <b>VT products</b> with the label facing the camera<br>• Name each one as you show it<br>• Mention you can now find VT at pharmacies</p></div>
+     <li class="step"><span class="sn">07</span><div><h4>Show your VT picks</h4>
+      <div class="fgd"><b>FILM GUIDE</b><p>• Hold up the <b>VT products recommended for your skin</b>, label facing the camera<br>• Name each one and why it suits your skin type<br>• Mention <b>VT is launching in U.S. pharmacies</b>, starting at ESCO<br>• Keep it part of the visit story, not a standalone unboxing</p></div>
       <div class="script"><b>SCRIPT · EXAMPLE</b>“They recommended VT products! I’m actually a big fan of them, but I didn’t know you could get them at pharmacies now! The staff said they’ll be launching in more stores, but for now you can come to ESCO Pharmacy to get your skin analysis!”</div>
       <div class="demo"><figure><div class="dm"><img src="img/ref/t31.jpg" alt="Creator holding a basket of recommended products" loading="lazy"></div><figcaption>“…to add to my routine”</figcaption></figure><figure><div class="dm"><img src="img/ref/t36.jpg" alt="Creator holding up a product to the camera" loading="lazy"></div><figcaption>Label facing the camera</figcaption></figure></div></div></li>
 
      <li class="step"><span class="sn">08</span><div><h4>Walk around the store &amp; sign off</h4>
-      <div class="fgd"><b>FILM GUIDE</b><p>• Film a few quick clips around the store and the VT shelf<br>• End with a sum-up of your experience<br>• Finish outside with the storefront and the <b>address</b> on screen</p></div>
-      <div class="script"><b>SCRIPT · EXAMPLE</b>“[Your experience in one line.] Definitely check out ESCO Pharmacy at 687 9th Ave, New York, NY 10036!”</div>
-      <div class="demo"><figure><div class="dm"><img src="img/ref/t33.jpg" alt="Wide shot of the store aisles" loading="lazy"></div><figcaption>Walk the store</figcaption></figure><figure><div class="dm"><img src="img/ref/t35.jpg" alt="Product shelves" loading="lazy"></div><figcaption>Show the shelves</figcaption></figure><figure><div class="dm"><img src="img/ref/t37.jpg" alt="Storefront with location on screen" loading="lazy"></div><figcaption>Storefront + 📍 address</figcaption></figure></div></div></li>
+      <div class="fgd"><b>FILM GUIDE</b><p>• Film the <b>VT shelf</b>, including the new lines: <b>Azelaic Acid, Retinal Peptide &amp; Glucamune</b><br>• End with a sum-up of your experience<br>• Mention the <b>upcoming VT giveaway</b> and tell viewers to follow VT<br>• Finish outside with the storefront and the <b>address</b> on screen</p></div>
+      <div class="script"><b>SCRIPT · EXAMPLE</b>“[Your experience in one line.] Definitely check out ESCO Pharmacy at 687 9th Ave, New York, NY 10036! And VT is doing a giveaway soon, so follow @vtcosmetics_global to stay tuned!”</div>
+      <div class="demo"><figure><div class="dm"><img src="img/ref/t33.jpg" alt="Wide shot of the store aisles" loading="lazy"></div><figcaption>Walk the store &amp; VT shelf</figcaption></figure><figure><div class="dm"><img src="img/ref/t35.jpg" alt="Product shelves" loading="lazy"></div><figcaption>Show the shelves</figcaption></figure><figure><div class="dm"><img src="img/ref/t37.jpg" alt="Storefront with location on screen" loading="lazy"></div><figcaption>Storefront + 📍 address</figcaption></figure></div></div></li>
     </ol></div>
    </div>
   </div>
@@ -755,15 +839,17 @@ body::before{background:linear-gradient(90deg,#17733d,#25964f 50%,#9bd36a) !impo
 
 ESCO Pharmacy (📍 687 9th Ave, New York, NY 10036) is now offering free skincare analysis! The staff were so helpful, and one of my favorite Korean brands, VT Cosmetics, is there! They helped me find products to build a good skincare routine customized to my skin based on my results.
 
-This is super high-tech! If you ever wanted to go to Korea to try a skin analysis, now you don’t have to!! Definitely check it out. They also have a variety of VT products, from skincare to scalp care!</p>
-   <div class="tags"><span class="tag">@vtcosmetics_global</span> <span class="tag fill">[HASHTAGS]</span></div>
-   <p class="gnote">Make it yours: change the wording, but keep the location, the free skin analysis, VT Cosmetics, and the tags.</p>
+This is super high-tech! If you ever wanted to go to Korea to try a skin analysis, now you don’t have to!! Definitely check it out. VT just launched in U.S. pharmacies, and ESCO has everything from Reedle Shot and PDRN to the new Azelaic Acid, Retinal Peptide and Glucamune lines!
+
+🎁 VT is doing a giveaway soon, so follow @vtcosmetics_global to stay tuned!</p>
+   <div class="tags"><span class="tag">@vtcosmetics_global</span> <span class="tag">#VTCosmetics</span> <span class="tag">#VTPharmacyLaunch</span> <span class="tag">#FreeSkinAnalysis</span> <span class="tag">#SkinAnalysis</span> <span class="tag">#NYC</span> <span class="tag">#ThingsToDoInNYC</span> <span class="tag">#KBeauty</span> <span class="tag">#KoreanSkincare</span> <span class="tag">#ESCOPharmacy</span></div>
+   <p class="gnote">Make it yours: change the wording, but keep the location, the free skin analysis, VT’s pharmacy launch, the giveaway, and the tags.</p>
   </div>
  </article>
  <a class="back" href="#home">← Back to main</a>
 </div></section></main>
 <footer class="foot"><div class="wrap"><div class="rule" aria-hidden="true"></div>
- <div class="c1">CREATOR GUIDE</div><p class="c2">This guide is for invited creators only. Please do not share it externally.</p><div class="c3">VT COSMETICS</div></div></footer>
+ <div class="c1">CONFIDENTIAL</div><p class="c2">This guide is for invited creators only. Please do not share it externally.</p><div class="c3">VT COSMETICS</div></div></footer>
 <script>
 (function(){
   var root=document.documentElement;
